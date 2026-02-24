@@ -1,1 +1,28 @@
 @import "tailwindcss";
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+:root {
+  /* Color System - OKLCH */
+  --color-logo: #f1e5cf;
+  --color-bg-test: #efeacd;
+  --color-text: #922420;
+  --color-text-2: #eb6971;
+  --color-primary-brown: oklch(47.6% 0.114 61.907);
+  --color-light-caramel: oklch(72% 0.12 61.907);
+  --color-cream: oklch(94% 0.04 61.907);
+  --color-espresso-dark: oklch(22% 0.08 61.907);
+  --color-warm-white: oklch(98% 0.015 61.907);
+  --color-accent-gold: oklch(78% 0.13 75deg);
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
