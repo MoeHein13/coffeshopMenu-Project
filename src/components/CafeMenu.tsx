@@ -29,8 +29,12 @@ const CafeMenu = () => {
         <div className="absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-black/20 to-transparent" />
 
         <div className="absolute bottom-8 left-4 z-10 text-(--color-cream) sm:left-6">
-          <p className="text-[11px] uppercase tracking-[0.24em] opacity-90">Fresh Daily</p>
-          <h1 className="text-2xl font-serif font-bold sm:text-3xl">Cafe Menu</h1>
+          <p className="text-[11px] uppercase tracking-[0.24em] opacity-90">
+            Mad Bites
+          </p>
+          <h1 className="text-2xl font-serif font-bold sm:text-3xl">
+            Cafe Menu
+          </h1>
         </div>
 
         <svg
@@ -49,9 +53,15 @@ const CafeMenu = () => {
       <nav className="sticky top-0 z-20 -mt-2 border-b border-(--color-primary-brown)/20 bg-(--color-logo) px-4 py-3">
         <div className="flex items-center justify-between gap-3">
           <div className="flex min-w-0 items-center gap-2">
-            <img src={logo} alt="logo" className="h-12 w-9 rounded-sm object-cover" />
+            <img
+              src={logo}
+              alt="logo"
+              className="h-12 w-9 rounded-sm object-cover"
+            />
             <div className="shrink-0">
-              <p className="text-sm font-serif font-bold text-(--color-text)">Mad Bites</p>
+              <p className="text-sm font-serif font-bold text-(--color-text)">
+                Mad Bites
+              </p>
               <p className="text-[10px] font-serif font-semibold italic text-(--color-text-2)">
                 Cafe & Desserts
               </p>
@@ -117,7 +127,9 @@ const CafeMenu = () => {
                 >
                   <p className="text-sm font-semibold">{item}</p>
                   <p className="mt-1 text-xs text-(--color-text)/70">
-                    {index % 2 === 0 ? "Hot / Cold available" : "Fresh batch today"}
+                    {index % 2 === 0
+                      ? "Hot / Cold available"
+                      : "Fresh batch today"}
                   </p>
                 </div>
               ))}
